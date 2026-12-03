@@ -9,6 +9,10 @@ Boostrap a Python CLI using `click` from a CWL `CommandLineTool`(s).
 
 -----
 
+> [!IMPORTANT]
+> Starting with version 0.11.0, Python 3.10 support has been removed because it has
+> reached end of life (EOL). Python 3.15 is now supported.
+
 ## Table of Contents
 
 - [Installation](#installation)

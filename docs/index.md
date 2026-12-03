@@ -1,5 +1,10 @@
 # Introduction
 
+!!! important "Python version support"
+
+    Starting with version 0.11.0, Python 3.10 support has been removed because it has
+    reached end of life (EOL). Python 3.15 is now supported.
+
 ## Rationale
 
 Taking inspiration from the [Contract-First Development](https://openpracticelibrary.com/practice/contract-first-development/) approach, this small tool aims to simplify the development of Python CLI with [Click](https://click.palletsprojects.com/en/stable/) to be integrated in [CWL Command Line Tool](https://www.commonwl.org/user_guide/topics/command-line-tool.html).
