@@ -23,6 +23,16 @@ release tags.
 
 ### Security
 
+## [0.11.0] - 2026-12-03
+
+### Changed
+
+- Bump the package minor version from 0.10.1 to 0.11.0.
+- Require Python 3.11 or newer, remove the Python 3.10 classifier, and add the Python 3.15 classifier.
+- Set the Hatch test matrix and package workflow Python matrix to Python 3.11–3.15.
+- Remove the local editable `transpiler-mate-api` override from `[tool.uv.sources]`.
+- Document Python version support in the README and documentation landing page with notices for version 0.11.0.
+
 ## [0.10.1] - 2026-09-27
 
 ### Changed
@@ -178,7 +188,8 @@ release tags.
 - Apache-2.0 license and notice files.
 - README with the initial project purpose and installation instructions.
 
-[Unreleased]: https://github.com/Transpiler-Mate/cwl2click/compare/v0.10.1...HEAD
+[Unreleased]: https://github.com/Transpiler-Mate/cwl2click/compare/v0.11.0...HEAD
+[0.11.0]: https://github.com/Transpiler-Mate/cwl2click/compare/v0.10.1...v0.11.0
 [0.10.1]: https://github.com/Transpiler-Mate/cwl2click/compare/v0.10.0...v0.10.1
 [0.10.0]: https://github.com/Transpiler-Mate/cwl2click/compare/v0.9.0...v0.10.0
 [0.9.0]: https://github.com/Transpiler-Mate/cwl2click/compare/v0.8.0...v0.9.0
